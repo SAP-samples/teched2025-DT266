@@ -25,18 +25,22 @@ We outline how to logon to the system and how to access your package for these e
 <table>
     <tr>
     <td>System</td>
-    <td><i>System Id  provided in the session</i></td>
+    <td><b>AI1</b> - https://d8b08efd-5c3c-4cf0-9596-f907b94337c1.abap-web.eu10.hana.ondemand.com</td>
+    <td><b>AI5</b> - https://811b8f03-fcbb-4aef-84ea-be223d95c35d.abap-web.eu10.hana.ondemand.com</td>
   </tr>
   <tr>
     <td>User</td>
      <td><i>User provided in the session</i></td>
+     <td><i>User provided in the session</i></td>
   </tr>
       <tr>
     <td>Password</td>
-    <td><i>Password provided in the session</i></td>
+    <td>Password provided in the sessio</td>
+    <td>Password provided in the session</td>
   </tr>
   <tr>
     <td>Exercise Package</td>
+    <td>ZDT266_### <br><i>Don't forget to replace all occurences of the placeholder ### with your assigned location and group number in the exercise steps below.</i></td>
     <td>ZDT266_### <br><i>Don't forget to replace all occurences of the placeholder ### with your assigned location and group number in the exercise steps below.</i></td>
   </tr>
 </table>
